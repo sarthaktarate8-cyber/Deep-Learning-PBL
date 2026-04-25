@@ -1,0 +1,24 @@
+# ============================================
+# Fake Currency Detection System
+# Python Dependencies
+# ============================================
+
+# Deep Learning Framework
+tensorflow>=2.12.0
+
+# Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Data Science & Visualization
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+
+# Web Application
+streamlit>=1.28.0
+
+# Utilities
+tqdm>=4.65.0
